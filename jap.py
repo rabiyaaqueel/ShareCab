@@ -14,7 +14,7 @@ app.secret_key = "supersecretkey"
 geolocator = Nominatim(user_agent="ride_app")
 
 # Redis connection
-r = redis.Redis(host='redis-17009.c8.us-east-1-2.ec2.redns.redis-cloud.com', port=17009, password="p1YNWfO8U32w4fNu8BSfnho2TOYTZnKH", decode_responses=True)
+r = redis.Redis(host='redis-11179.c278.us-east-1-4.ec2.redns.redis-cloud.com', port=11179, password="U93GzmIp0NUcCnYwKkBQXZoUGCP5oASv", decode_responses=True)
 
 # --------------------------------
 # CHATBOT SETUP
